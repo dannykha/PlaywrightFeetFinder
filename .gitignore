@@ -1,0 +1,38 @@
+# ------------------
+# Node / npm
+# ------------------
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# ------------------
+# Playwright
+# ------------------
+playwright-report/
+test-results/
+playwright/.cache/
+
+# ------------------
+# Python
+# ------------------
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ------------------
+# Environment variables
+# ------------------
+.env
+
+# ------------------
+# OS junk
+# ------------------
+.DS_Store
+Thumbs.db
+
+# ------------------
+# Screenshots / outputs
+# ------------------
+screenshots/
+output/
